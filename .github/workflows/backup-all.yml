@@ -1,9 +1,9 @@
 name: Backup All Services
 
 on:
-  schedule:
-    # Same cadence as the former backup-storage.yml, the only scheduled backup (daily 02:00 UTC).
-    - cron: '0 2 * * *'
+  # schedule:
+  #   # Same cadence as the former backup-storage.yml, the only scheduled backup (daily 02:00 UTC).
+  #   - cron: '0 2 * * *'
   workflow_dispatch:
 
 permissions:
